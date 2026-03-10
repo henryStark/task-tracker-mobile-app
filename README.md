@@ -5,7 +5,7 @@ A simple, elegant task management application built with React Native and Expo. 
 ## 🚀 Live Demo & Submission
 
 ### Repository
-- **GitHub Repository**: [https://github.com/yourusername/task-tracker-app](https://github.com/yourusername/task-tracker-app)
+- **GitHub Repository**: [https://github.com/henryStark/task-tracker-app](https://github.com/henryStark/task-tracker-app)
 - **Live Demo**: Scan the QR code below or visit the Expo link
 
 ### Quick Test Instructions
@@ -31,9 +31,7 @@ A simple, elegant task management application built with React Native and Expo. 
 ### Main Interface
 ![Task Tracker App Screenshot](./screenshots/app-screenshot.png)
 
-*Screenshot showing the main task management interface with add task functionality, task list, and filter options*
-
-> **Note**: To add your screenshot, create a `screenshots` folder in the root directory and add your image as `app-screenshot.png`
+*The Task Tracker app showing the main interface with task input field, filter buttons (All, Active, Completed), and a list of tasks. The screenshot demonstrates one completed task (task-1) and two active tasks (Task 4, Task 5) with delete functionality.*
 
 ## Prerequisites
 
@@ -53,7 +51,7 @@ Before running this app, make sure you have the following installed:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/task-tracker-app.git
+   git clone https://github.com/henryStark/task-tracker-app.git
    cd task-tracker-app
    ```
 
@@ -105,7 +103,7 @@ The fastest way to test this app is using Expo Go on your phone:
 1. **Download Expo Go**: Visit [expo.dev/go](https://expo.dev/go) and install the app
 2. **Clone and setup**: 
    ```bash
-   git clone https://github.com/yourusername/task-tracker-app.git
+   git clone https://github.com/henryStark/task-tracker-app.git
    cd task-tracker-app
    npm install
    ```
